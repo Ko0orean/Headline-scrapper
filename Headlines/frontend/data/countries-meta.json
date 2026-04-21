@@ -1,0 +1,1144 @@
+{
+"regions":{
+"NA":"North America",
+"LA":"Latin America",
+"EU":"Europe",
+"ME":"Middle East",
+"AF":"Africa",
+"SA":"South Asia",
+"EA":"East Asia",
+"SE":"Southeast Asia",
+"OC":"Oceania",
+"AN":null
+},
+"countries":{
+"124":{
+"name":"Canada",
+"db_name":"Canada",
+"region_code":"NA",
+"region":"North America"
+},
+"840":{
+"name":"United States of America",
+"db_name":"United States",
+"region_code":"NA",
+"region":"North America"
+},
+"304":{
+"name":"Greenland",
+"db_name":"Greenland",
+"region_code":"NA",
+"region":"North America"
+},
+"484":{
+"name":"Mexico",
+"db_name":"Mexico",
+"region_code":"LA",
+"region":"Latin America"
+},
+"320":{
+"name":"Guatemala",
+"db_name":"Guatemala",
+"region_code":"LA",
+"region":"Latin America"
+},
+"222":{
+"name":"El Salvador",
+"db_name":"El Salvador",
+"region_code":"LA",
+"region":"Latin America"
+},
+"340":{
+"name":"Honduras",
+"db_name":"Honduras",
+"region_code":"LA",
+"region":"Latin America"
+},
+"558":{
+"name":"Nicaragua",
+"db_name":"Nicaragua",
+"region_code":"LA",
+"region":"Latin America"
+},
+"188":{
+"name":"Costa Rica",
+"db_name":"Costa Rica",
+"region_code":"LA",
+"region":"Latin America"
+},
+"591":{
+"name":"Panama",
+"db_name":"Panama",
+"region_code":"LA",
+"region":"Latin America"
+},
+"192":{
+"name":"Cuba",
+"db_name":"Cuba",
+"region_code":"LA",
+"region":"Latin America"
+},
+"214":{
+"name":"Dominican Republic",
+"db_name":"Dominican Republic",
+"region_code":"LA",
+"region":"Latin America"
+},
+"332":{
+"name":"Haiti",
+"db_name":"Haiti",
+"region_code":"LA",
+"region":"Latin America"
+},
+"388":{
+"name":"Jamaica",
+"db_name":"Jamaica",
+"region_code":"LA",
+"region":"Latin America"
+},
+"630":{
+"name":"Puerto Rico",
+"db_name":"Puerto Rico",
+"region_code":"LA",
+"region":"Latin America"
+},
+"084":{
+"name":"Belize",
+"db_name":"Belize",
+"region_code":"LA",
+"region":"Latin America"
+},
+"044":{
+"name":"Bahamas",
+"db_name":"Bahamas",
+"region_code":"LA",
+"region":"Latin America"
+},
+"780":{
+"name":"Trinidad and Tobago",
+"db_name":"Trinidad and Tobago",
+"region_code":"LA",
+"region":"Latin America"
+},
+"032":{
+"name":"Argentina",
+"db_name":"Argentina",
+"region_code":"LA",
+"region":"Latin America"
+},
+"068":{
+"name":"Bolivia",
+"db_name":"Bolivia",
+"region_code":"LA",
+"region":"Latin America"
+},
+"076":{
+"name":"Brazil",
+"db_name":"Brazil",
+"region_code":"LA",
+"region":"Latin America"
+},
+"152":{
+"name":"Chile",
+"db_name":"Chile",
+"region_code":"LA",
+"region":"Latin America"
+},
+"170":{
+"name":"Colombia",
+"db_name":"Colombia",
+"region_code":"LA",
+"region":"Latin America"
+},
+"218":{
+"name":"Ecuador",
+"db_name":"Ecuador",
+"region_code":"LA",
+"region":"Latin America"
+},
+"328":{
+"name":"Guyana",
+"db_name":"Guyana",
+"region_code":"LA",
+"region":"Latin America"
+},
+"600":{
+"name":"Paraguay",
+"db_name":"Paraguay",
+"region_code":"LA",
+"region":"Latin America"
+},
+"604":{
+"name":"Peru",
+"db_name":"Peru",
+"region_code":"LA",
+"region":"Latin America"
+},
+"740":{
+"name":"Suriname",
+"db_name":"Suriname",
+"region_code":"LA",
+"region":"Latin America"
+},
+"858":{
+"name":"Uruguay",
+"db_name":"Uruguay",
+"region_code":"LA",
+"region":"Latin America"
+},
+"862":{
+"name":"Venezuela",
+"db_name":"Venezuela",
+"region_code":"LA",
+"region":"Latin America"
+},
+"238":{
+"name":"Falkland Islands",
+"db_name":"Falkland Islands",
+"region_code":"LA",
+"region":"Latin America"
+},
+"008":{
+"name":"Albania",
+"db_name":"Albania",
+"region_code":"EU",
+"region":"Europe"
+},
+"020":{
+"name":"Andorra",
+"db_name":"Andorra",
+"region_code":"EU",
+"region":"Europe"
+},
+"040":{
+"name":"Austria",
+"db_name":"Austria",
+"region_code":"EU",
+"region":"Europe"
+},
+"112":{
+"name":"Belarus",
+"db_name":"Belarus",
+"region_code":"EU",
+"region":"Europe"
+},
+"056":{
+"name":"Belgium",
+"db_name":"Belgium",
+"region_code":"EU",
+"region":"Europe"
+},
+"070":{
+"name":"Bosnia and Herzegovina",
+"db_name":"Bosnia and Herzegovina",
+"region_code":"EU",
+"region":"Europe"
+},
+"100":{
+"name":"Bulgaria",
+"db_name":"Bulgaria",
+"region_code":"EU",
+"region":"Europe"
+},
+"191":{
+"name":"Croatia",
+"db_name":"Croatia",
+"region_code":"EU",
+"region":"Europe"
+},
+"196":{
+"name":"Cyprus",
+"db_name":"Cyprus",
+"region_code":"EU",
+"region":"Europe"
+},
+"203":{
+"name":"Czechia",
+"db_name":"Czechia",
+"region_code":"EU",
+"region":"Europe"
+},
+"208":{
+"name":"Denmark",
+"db_name":"Denmark",
+"region_code":"EU",
+"region":"Europe"
+},
+"233":{
+"name":"Estonia",
+"db_name":"Estonia",
+"region_code":"EU",
+"region":"Europe"
+},
+"246":{
+"name":"Finland",
+"db_name":"Finland",
+"region_code":"EU",
+"region":"Europe"
+},
+"250":{
+"name":"France",
+"db_name":"France",
+"region_code":"EU",
+"region":"Europe"
+},
+"276":{
+"name":"Germany",
+"db_name":"Germany",
+"region_code":"EU",
+"region":"Europe"
+},
+"300":{
+"name":"Greece",
+"db_name":"Greece",
+"region_code":"EU",
+"region":"Europe"
+},
+"348":{
+"name":"Hungary",
+"db_name":"Hungary",
+"region_code":"EU",
+"region":"Europe"
+},
+"352":{
+"name":"Iceland",
+"db_name":"Iceland",
+"region_code":"EU",
+"region":"Europe"
+},
+"372":{
+"name":"Ireland",
+"db_name":"Ireland",
+"region_code":"EU",
+"region":"Europe"
+},
+"380":{
+"name":"Italy",
+"db_name":"Italy",
+"region_code":"EU",
+"region":"Europe"
+},
+"428":{
+"name":"Latvia",
+"db_name":"Latvia",
+"region_code":"EU",
+"region":"Europe"
+},
+"438":{
+"name":"Liechtenstein",
+"db_name":"Liechtenstein",
+"region_code":"EU",
+"region":"Europe"
+},
+"440":{
+"name":"Lithuania",
+"db_name":"Lithuania",
+"region_code":"EU",
+"region":"Europe"
+},
+"442":{
+"name":"Luxembourg",
+"db_name":"Luxembourg",
+"region_code":"EU",
+"region":"Europe"
+},
+"470":{
+"name":"Malta",
+"db_name":"Malta",
+"region_code":"EU",
+"region":"Europe"
+},
+"498":{
+"name":"Moldova",
+"db_name":"Moldova",
+"region_code":"EU",
+"region":"Europe"
+},
+"499":{
+"name":"Montenegro",
+"db_name":"Montenegro",
+"region_code":"EU",
+"region":"Europe"
+},
+"528":{
+"name":"Netherlands",
+"db_name":"Netherlands",
+"region_code":"EU",
+"region":"Europe"
+},
+"807":{
+"name":"North Macedonia",
+"db_name":"North Macedonia",
+"region_code":"EU",
+"region":"Europe"
+},
+"578":{
+"name":"Norway",
+"db_name":"Norway",
+"region_code":"EU",
+"region":"Europe"
+},
+"616":{
+"name":"Poland",
+"db_name":"Poland",
+"region_code":"EU",
+"region":"Europe"
+},
+"620":{
+"name":"Portugal",
+"db_name":"Portugal",
+"region_code":"EU",
+"region":"Europe"
+},
+"642":{
+"name":"Romania",
+"db_name":"Romania",
+"region_code":"EU",
+"region":"Europe"
+},
+"688":{
+"name":"Serbia",
+"db_name":"Serbia",
+"region_code":"EU",
+"region":"Europe"
+},
+"703":{
+"name":"Slovakia",
+"db_name":"Slovakia",
+"region_code":"EU",
+"region":"Europe"
+},
+"705":{
+"name":"Slovenia",
+"db_name":"Slovenia",
+"region_code":"EU",
+"region":"Europe"
+},
+"724":{
+"name":"Spain",
+"db_name":"Spain",
+"region_code":"EU",
+"region":"Europe"
+},
+"752":{
+"name":"Sweden",
+"db_name":"Sweden",
+"region_code":"EU",
+"region":"Europe"
+},
+"756":{
+"name":"Switzerland",
+"db_name":"Switzerland",
+"region_code":"EU",
+"region":"Europe"
+},
+"792":{
+"name":"Turkey",
+"db_name":"Turkey",
+"region_code":"EU",
+"region":"Europe"
+},
+"804":{
+"name":"Ukraine",
+"db_name":"Ukraine",
+"region_code":"EU",
+"region":"Europe"
+},
+"826":{
+"name":"United Kingdom",
+"db_name":"United Kingdom",
+"region_code":"EU",
+"region":"Europe"
+},
+"643":{
+"name":"Russia",
+"db_name":"Russia",
+"region_code":"EU",
+"region":"Europe"
+},
+"248":{
+"name":"Aland",
+"db_name":"Aland",
+"region_code":"EU",
+"region":"Europe"
+},
+"234":{
+"name":"Faroe Islands",
+"db_name":"Faroe Islands",
+"region_code":"EU",
+"region":"Europe"
+},
+"292":{
+"name":"Gibraltar",
+"db_name":"Gibraltar",
+"region_code":"EU",
+"region":"Europe"
+},
+"051":{
+"name":"Armenia",
+"db_name":"Armenia",
+"region_code":"ME",
+"region":"Middle East"
+},
+"031":{
+"name":"Azerbaijan",
+"db_name":"Azerbaijan",
+"region_code":"ME",
+"region":"Middle East"
+},
+"048":{
+"name":"Bahrain",
+"db_name":"Bahrain",
+"region_code":"ME",
+"region":"Middle East"
+},
+"268":{
+"name":"Georgia",
+"db_name":"Georgia",
+"region_code":"ME",
+"region":"Middle East"
+},
+"364":{
+"name":"Iran",
+"db_name":"Iran",
+"region_code":"ME",
+"region":"Middle East"
+},
+"368":{
+"name":"Iraq",
+"db_name":"Iraq",
+"region_code":"ME",
+"region":"Middle East"
+},
+"376":{
+"name":"Israel",
+"db_name":"Israel",
+"region_code":"ME",
+"region":"Middle East"
+},
+"400":{
+"name":"Jordan",
+"db_name":"Jordan",
+"region_code":"ME",
+"region":"Middle East"
+},
+"414":{
+"name":"Kuwait",
+"db_name":"Kuwait",
+"region_code":"ME",
+"region":"Middle East"
+},
+"422":{
+"name":"Lebanon",
+"db_name":"Lebanon",
+"region_code":"ME",
+"region":"Middle East"
+},
+"512":{
+"name":"Oman",
+"db_name":"Oman",
+"region_code":"ME",
+"region":"Middle East"
+},
+"275":{
+"name":"Palestine",
+"db_name":"Palestine",
+"region_code":"ME",
+"region":"Middle East"
+},
+"634":{
+"name":"Qatar",
+"db_name":"Qatar",
+"region_code":"ME",
+"region":"Middle East"
+},
+"682":{
+"name":"Saudi Arabia",
+"db_name":"Saudi Arabia",
+"region_code":"ME",
+"region":"Middle East"
+},
+"760":{
+"name":"Syria",
+"db_name":"Syria",
+"region_code":"ME",
+"region":"Middle East"
+},
+"784":{
+"name":"United Arab Emirates",
+"db_name":"United Arab Emirates",
+"region_code":"ME",
+"region":"Middle East"
+},
+"887":{
+"name":"Yemen",
+"db_name":"Yemen",
+"region_code":"ME",
+"region":"Middle East"
+},
+"398":{
+"name":"Kazakhstan",
+"db_name":"Kazakhstan",
+"region_code":"ME",
+"region":"Middle East"
+},
+"417":{
+"name":"Kyrgyzstan",
+"db_name":"Kyrgyzstan",
+"region_code":"ME",
+"region":"Middle East"
+},
+"762":{
+"name":"Tajikistan",
+"db_name":"Tajikistan",
+"region_code":"ME",
+"region":"Middle East"
+},
+"795":{
+"name":"Turkmenistan",
+"db_name":"Turkmenistan",
+"region_code":"ME",
+"region":"Middle East"
+},
+"860":{
+"name":"Uzbekistan",
+"db_name":"Uzbekistan",
+"region_code":"ME",
+"region":"Middle East"
+},
+"012":{
+"name":"Algeria",
+"db_name":"Algeria",
+"region_code":"AF",
+"region":"Africa"
+},
+"024":{
+"name":"Angola",
+"db_name":"Angola",
+"region_code":"AF",
+"region":"Africa"
+},
+"204":{
+"name":"Benin",
+"db_name":"Benin",
+"region_code":"AF",
+"region":"Africa"
+},
+"072":{
+"name":"Botswana",
+"db_name":"Botswana",
+"region_code":"AF",
+"region":"Africa"
+},
+"854":{
+"name":"Burkina Faso",
+"db_name":"Burkina Faso",
+"region_code":"AF",
+"region":"Africa"
+},
+"108":{
+"name":"Burundi",
+"db_name":"Burundi",
+"region_code":"AF",
+"region":"Africa"
+},
+"120":{
+"name":"Cameroon",
+"db_name":"Cameroon",
+"region_code":"AF",
+"region":"Africa"
+},
+"140":{
+"name":"Central African Republic",
+"db_name":"Central African Republic",
+"region_code":"AF",
+"region":"Africa"
+},
+"148":{
+"name":"Chad",
+"db_name":"Chad",
+"region_code":"AF",
+"region":"Africa"
+},
+"180":{
+"name":"Democratic Republic of the Congo",
+"db_name":"Democratic Republic of the Congo",
+"region_code":"AF",
+"region":"Africa"
+},
+"178":{
+"name":"Republic of the Congo",
+"db_name":"Republic of the Congo",
+"region_code":"AF",
+"region":"Africa"
+},
+"384":{
+"name":"Ivory Coast",
+"db_name":"Ivory Coast",
+"region_code":"AF",
+"region":"Africa"
+},
+"262":{
+"name":"Djibouti",
+"db_name":"Djibouti",
+"region_code":"AF",
+"region":"Africa"
+},
+"818":{
+"name":"Egypt",
+"db_name":"Egypt",
+"region_code":"AF",
+"region":"Africa"
+},
+"226":{
+"name":"Equatorial Guinea",
+"db_name":"Equatorial Guinea",
+"region_code":"AF",
+"region":"Africa"
+},
+"232":{
+"name":"Eritrea",
+"db_name":"Eritrea",
+"region_code":"AF",
+"region":"Africa"
+},
+"231":{
+"name":"Ethiopia",
+"db_name":"Ethiopia",
+"region_code":"AF",
+"region":"Africa"
+},
+"266":{
+"name":"Gabon",
+"db_name":"Gabon",
+"region_code":"AF",
+"region":"Africa"
+},
+"270":{
+"name":"Gambia",
+"db_name":"Gambia",
+"region_code":"AF",
+"region":"Africa"
+},
+"288":{
+"name":"Ghana",
+"db_name":"Ghana",
+"region_code":"AF",
+"region":"Africa"
+},
+"324":{
+"name":"Guinea",
+"db_name":"Guinea",
+"region_code":"AF",
+"region":"Africa"
+},
+"624":{
+"name":"Guinea-Bissau",
+"db_name":"Guinea-Bissau",
+"region_code":"AF",
+"region":"Africa"
+},
+"404":{
+"name":"Kenya",
+"db_name":"Kenya",
+"region_code":"AF",
+"region":"Africa"
+},
+"426":{
+"name":"Lesotho",
+"db_name":"Lesotho",
+"region_code":"AF",
+"region":"Africa"
+},
+"430":{
+"name":"Liberia",
+"db_name":"Liberia",
+"region_code":"AF",
+"region":"Africa"
+},
+"434":{
+"name":"Libya",
+"db_name":"Libya",
+"region_code":"AF",
+"region":"Africa"
+},
+"450":{
+"name":"Madagascar",
+"db_name":"Madagascar",
+"region_code":"AF",
+"region":"Africa"
+},
+"454":{
+"name":"Malawi",
+"db_name":"Malawi",
+"region_code":"AF",
+"region":"Africa"
+},
+"466":{
+"name":"Mali",
+"db_name":"Mali",
+"region_code":"AF",
+"region":"Africa"
+},
+"478":{
+"name":"Mauritania",
+"db_name":"Mauritania",
+"region_code":"AF",
+"region":"Africa"
+},
+"480":{
+"name":"Mauritius",
+"db_name":"Mauritius",
+"region_code":"AF",
+"region":"Africa"
+},
+"504":{
+"name":"Morocco",
+"db_name":"Morocco",
+"region_code":"AF",
+"region":"Africa"
+},
+"508":{
+"name":"Mozambique",
+"db_name":"Mozambique",
+"region_code":"AF",
+"region":"Africa"
+},
+"516":{
+"name":"Namibia",
+"db_name":"Namibia",
+"region_code":"AF",
+"region":"Africa"
+},
+"562":{
+"name":"Niger",
+"db_name":"Niger",
+"region_code":"AF",
+"region":"Africa"
+},
+"566":{
+"name":"Nigeria",
+"db_name":"Nigeria",
+"region_code":"AF",
+"region":"Africa"
+},
+"646":{
+"name":"Rwanda",
+"db_name":"Rwanda",
+"region_code":"AF",
+"region":"Africa"
+},
+"686":{
+"name":"Senegal",
+"db_name":"Senegal",
+"region_code":"AF",
+"region":"Africa"
+},
+"694":{
+"name":"Sierra Leone",
+"db_name":"Sierra Leone",
+"region_code":"AF",
+"region":"Africa"
+},
+"706":{
+"name":"Somalia",
+"db_name":"Somalia",
+"region_code":"AF",
+"region":"Africa"
+},
+"710":{
+"name":"South Africa",
+"db_name":"South Africa",
+"region_code":"AF",
+"region":"Africa"
+},
+"728":{
+"name":"South Sudan",
+"db_name":"South Sudan",
+"region_code":"AF",
+"region":"Africa"
+},
+"729":{
+"name":"Sudan",
+"db_name":"Sudan",
+"region_code":"AF",
+"region":"Africa"
+},
+"748":{
+"name":"eSwatini",
+"db_name":"eSwatini",
+"region_code":"AF",
+"region":"Africa"
+},
+"834":{
+"name":"Tanzania",
+"db_name":"Tanzania",
+"region_code":"AF",
+"region":"Africa"
+},
+"768":{
+"name":"Togo",
+"db_name":"Togo",
+"region_code":"AF",
+"region":"Africa"
+},
+"788":{
+"name":"Tunisia",
+"db_name":"Tunisia",
+"region_code":"AF",
+"region":"Africa"
+},
+"800":{
+"name":"Uganda",
+"db_name":"Uganda",
+"region_code":"AF",
+"region":"Africa"
+},
+"732":{
+"name":"W. Sahara",
+"db_name":"Western Sahara",
+"region_code":"AF",
+"region":"Africa"
+},
+"894":{
+"name":"Zambia",
+"db_name":"Zambia",
+"region_code":"AF",
+"region":"Africa"
+},
+"716":{
+"name":"Zimbabwe",
+"db_name":"Zimbabwe",
+"region_code":"AF",
+"region":"Africa"
+},
+"004":{
+"name":"Afghanistan",
+"db_name":"Afghanistan",
+"region_code":"SA",
+"region":"South Asia"
+},
+"050":{
+"name":"Bangladesh",
+"db_name":"Bangladesh",
+"region_code":"SA",
+"region":"South Asia"
+},
+"064":{
+"name":"Bhutan",
+"db_name":"Bhutan",
+"region_code":"SA",
+"region":"South Asia"
+},
+"356":{
+"name":"India",
+"db_name":"India",
+"region_code":"SA",
+"region":"South Asia"
+},
+"462":{
+"name":"Maldives",
+"db_name":"Maldives",
+"region_code":"SA",
+"region":"South Asia"
+},
+"524":{
+"name":"Nepal",
+"db_name":"Nepal",
+"region_code":"SA",
+"region":"South Asia"
+},
+"586":{
+"name":"Pakistan",
+"db_name":"Pakistan",
+"region_code":"SA",
+"region":"South Asia"
+},
+"144":{
+"name":"Sri Lanka",
+"db_name":"Sri Lanka",
+"region_code":"SA",
+"region":"South Asia"
+},
+"156":{
+"name":"China",
+"db_name":"China",
+"region_code":"EA",
+"region":"East Asia"
+},
+"344":{
+"name":"Hong Kong",
+"db_name":"Hong Kong",
+"region_code":"EA",
+"region":"East Asia"
+},
+"392":{
+"name":"Japan",
+"db_name":"Japan",
+"region_code":"EA",
+"region":"East Asia"
+},
+"408":{
+"name":"North Korea",
+"db_name":"North Korea",
+"region_code":"EA",
+"region":"East Asia"
+},
+"410":{
+"name":"South Korea",
+"db_name":"South Korea",
+"region_code":"EA",
+"region":"East Asia"
+},
+"446":{
+"name":"Macau",
+"db_name":"Macau",
+"region_code":"EA",
+"region":"East Asia"
+},
+"496":{
+"name":"Mongolia",
+"db_name":"Mongolia",
+"region_code":"EA",
+"region":"East Asia"
+},
+"158":{
+"name":"Taiwan",
+"db_name":"Taiwan",
+"region_code":"EA",
+"region":"East Asia"
+},
+"096":{
+"name":"Brunei",
+"db_name":"Brunei",
+"region_code":"SE",
+"region":"Southeast Asia"
+},
+"116":{
+"name":"Cambodia",
+"db_name":"Cambodia",
+"region_code":"SE",
+"region":"Southeast Asia"
+},
+"360":{
+"name":"Indonesia",
+"db_name":"Indonesia",
+"region_code":"SE",
+"region":"Southeast Asia"
+},
+"418":{
+"name":"Laos",
+"db_name":"Laos",
+"region_code":"SE",
+"region":"Southeast Asia"
+},
+"458":{
+"name":"Malaysia",
+"db_name":"Malaysia",
+"region_code":"SE",
+"region":"Southeast Asia"
+},
+"104":{
+"name":"Myanmar",
+"db_name":"Myanmar",
+"region_code":"SE",
+"region":"Southeast Asia"
+},
+"608":{
+"name":"Philippines",
+"db_name":"Philippines",
+"region_code":"SE",
+"region":"Southeast Asia"
+},
+"702":{
+"name":"Singapore",
+"db_name":"Singapore",
+"region_code":"SE",
+"region":"Southeast Asia"
+},
+"626":{
+"name":"Timor-Leste",
+"db_name":"Timor-Leste",
+"region_code":"SE",
+"region":"Southeast Asia"
+},
+"764":{
+"name":"Thailand",
+"db_name":"Thailand",
+"region_code":"SE",
+"region":"Southeast Asia"
+},
+"704":{
+"name":"Vietnam",
+"db_name":"Vietnam",
+"region_code":"SE",
+"region":"Southeast Asia"
+},
+"036":{
+"name":"Australia",
+"db_name":"Australia",
+"region_code":"OC",
+"region":"Oceania"
+},
+"090":{
+"name":"Solomon Islands",
+"db_name":"Solomon Islands",
+"region_code":"OC",
+"region":"Oceania"
+},
+"242":{
+"name":"Fiji",
+"db_name":"Fiji",
+"region_code":"OC",
+"region":"Oceania"
+},
+"540":{
+"name":"New Caledonia",
+"db_name":"New Caledonia",
+"region_code":"OC",
+"region":"Oceania"
+},
+"554":{
+"name":"New Zealand",
+"db_name":"New Zealand",
+"region_code":"OC",
+"region":"Oceania"
+},
+"598":{
+"name":"Papua New Guinea",
+"db_name":"Papua New Guinea",
+"region_code":"OC",
+"region":"Oceania"
+},
+"882":{
+"name":"Samoa",
+"db_name":"Samoa",
+"region_code":"OC",
+"region":"Oceania"
+},
+"548":{
+"name":"Vanuatu",
+"db_name":"Vanuatu",
+"region_code":"OC",
+"region":"Oceania"
+},
+"583":{
+"name":"Federated States of Micronesia",
+"db_name":"Federated States of Micronesia",
+"region_code":"OC",
+"region":"Oceania"
+},
+"010":{
+"name":"Antarctica",
+"db_name":"Antarctica",
+"region_code":"AN",
+"region":null
+},
+"260":{
+"name":"French Southern and Antarctic Lands",
+"db_name":"French Southern and Antarctic Lands",
+"region_code":"AN",
+"region":null
+}
+}
+}

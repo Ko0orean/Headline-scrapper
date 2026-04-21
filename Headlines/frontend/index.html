@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="color-scheme" content="light dark" />
+  <title>World Headlines</title>
+  <meta name="description" content="Live headlines from major world publishers, filtered by region, country, topic, sector and affiliation." />
+
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem("wh.theme");
+        if (saved === "light" || saved === "dark") {
+          document.documentElement.setAttribute("data-theme", saved);
+        }
+        var lang = localStorage.getItem("wh.locale");
+        if (lang) document.documentElement.setAttribute("lang", lang);
+      } catch (e) { /* ignore */ }
+    })();
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Noto+Sans+KR:wght@400;500;600&family=Noto+Sans+JP:wght@400;500;600&family=Noto+Sans+SC:wght@400;500;600&family=Noto+Sans+TC:wght@400;500;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <header class="masthead" role="banner">
+    <div class="masthead__brand" aria-label="World Headlines">
+      <span class="masthead__brand-rule" aria-hidden="true"></span>
+      <span data-i18n="brand">World Headlines</span>
+      <span class="masthead__tagline" data-i18n="tagline">Global press, one screen</span>
+    </div>
+
+    <div class="masthead__search" role="search">
+      <label class="visually-hidden" for="search" data-i18n="search_aria">Search headlines</label>
+      <input id="search" type="search" autocomplete="off" />
+    </div>
+
+    <div class="masthead__actions">
+      <select id="f-locale" class="lang-select" aria-label="Language"></select>
+
+      <button id="theme-toggle" class="icon-btn" type="button" aria-label="Toggle theme">
+        <span class="icon-btn__glyph" aria-hidden="true">
+          <svg id="theme-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/>
+          </svg>
+        </span>
+        <span id="theme-label" data-i18n="theme_dark">Dark</span>
+      </button>
+
+      <span id="stats" class="stats" aria-live="polite"></span>
+
+      <button id="refresh-btn" class="btn" type="button" data-i18n="refresh">Refresh</button>
+    </div>
+  </header>
+
+  <main class="page">
+    <section id="geo-panel" class="geo-panel" aria-labelledby="geo-title">
+      <div class="geo-panel__header">
+        <div class="geo-panel__heading">
+          <h2 id="geo-title" class="geo-panel__title" data-i18n="geo_title">Where in the world?</h2>
+          <span class="geo-panel__subtitle" data-i18n="geo_subtitle">Click a region, country, or affiliation.</span>
+        </div>
+        <button id="map-toggle" class="geo-panel__toggle" type="button" aria-expanded="true" aria-controls="map-collapsible">
+          <span id="map-toggle-label" data-i18n="map_collapse">Collapse map</span>
+          <span class="caret" aria-hidden="true"></span>
+        </button>
+      </div>
+
+      <div id="region-chips" class="chip-row" role="group" aria-label="Region filter"></div>
+
+      <div id="group-chips" class="chip-row" role="group" aria-label="Affiliation filter">
+        <span class="chip-row__label" data-i18n="groups_title">Affiliations</span>
+      </div>
+
+      <div id="map-collapsible" class="geo-panel__map-wrap">
+        <div id="map" class="map-frame" aria-hidden="false"></div>
+
+        <div class="map-legend" aria-hidden="true">
+          <span><span class="map-legend__dot" style="background: var(--map-land)"></span><span data-i18n="legend_countries">Countries</span></span>
+          <span><span class="map-legend__dot" style="background: var(--map-hover)"></span><span data-i18n="legend_hover">Hover</span></span>
+          <span><span class="map-legend__dot" style="background: var(--map-selected)"></span><span data-i18n="legend_selected">Selected</span></span>
+        </div>
+      </div>
+
+      <div id="active-filters" class="active-filters" aria-live="polite">
+        <span class="active-filters__label" data-i18n="active_filters">Active filters:</span>
+      </div>
+    </section>
+
+    <!-- Secondary filter rail. Each group has an `msel` widget wired up in
+         app.js; the widget behaves like a <select multiple> but with a nicer
+         UI and a search box. -->
+    <section class="filter-rail" aria-label="Secondary filters">
+      <div class="filter-rail__group">
+        <label class="filter-rail__label" data-i18n="country">Country (mentioned)</label>
+        <div id="f-country" class="msel" data-key="country"></div>
+      </div>
+      <div class="filter-rail__group">
+        <label class="filter-rail__label" data-i18n="outlet_country">Outlet origin</label>
+        <div id="f-outlet-country" class="msel" data-key="outlet_country"></div>
+      </div>
+      <div class="filter-rail__group">
+        <label class="filter-rail__label" data-i18n="topic">Topic</label>
+        <div id="f-topic" class="msel" data-key="topic"></div>
+      </div>
+      <div class="filter-rail__group">
+        <label class="filter-rail__label" data-i18n="sector">Sector</label>
+        <div id="f-sector" class="msel" data-key="sector"></div>
+      </div>
+      <div class="filter-rail__group">
+        <label class="filter-rail__label" data-i18n="religion">Religion</label>
+        <div id="f-religion" class="msel" data-key="religion"></div>
+      </div>
+      <div class="filter-rail__group">
+        <label class="filter-rail__label" data-i18n="outlet">Outlet</label>
+        <div id="f-outlet" class="msel" data-key="outlet"></div>
+      </div>
+      <div class="filter-rail__group">
+        <label class="filter-rail__label" data-i18n="language">Language</label>
+        <div id="f-language" class="msel" data-key="language"></div>
+      </div>
+      <div class="filter-rail__group">
+        <label class="filter-rail__label" data-i18n="lean">Political lean</label>
+        <div id="f-lean" class="msel" data-key="political_lean"></div>
+      </div>
+      <div class="filter-rail__group">
+        <label class="filter-rail__label" for="f-sort" data-i18n="sort">Sort</label>
+        <select id="f-sort">
+          <option value="published_at|desc" data-i18n="sort_new">Newest first</option>
+          <option value="published_at|asc" data-i18n="sort_old">Oldest first</option>
+          <option value="outlet_name|asc" data-i18n="sort_outlet">Outlet A-Z</option>
+        </select>
+      </div>
+    </section>
+
+    <section aria-labelledby="results-title">
+      <header class="results-header">
+        <h2 id="results-title" class="results-header__title" data-i18n="headlines">Headlines</h2>
+        <span id="results-count" class="results-header__count"></span>
+      </header>
+
+      <ul id="headlines" class="headline-list"></ul>
+
+      <nav class="pager" aria-label="Results pagination">
+        <button id="prev" class="btn" type="button" disabled data-i18n="prev">&larr; Newer</button>
+        <span id="page-indicator"></span>
+        <button id="next" class="btn" type="button" data-i18n="next">Older &rarr;</button>
+      </nav>
+    </section>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/topojson-client@3/dist/topojson-client.min.js"></script>
+
+  <script type="module" src="/app.js"></script>
+
+  <style>
+    .visually-hidden {
+      position: absolute !important;
+      width: 1px; height: 1px;
+      padding: 0; margin: -1px;
+      overflow: hidden; clip: rect(0,0,0,0);
+      white-space: nowrap; border: 0;
+    }
+  </style>
+</body>
+</html>
